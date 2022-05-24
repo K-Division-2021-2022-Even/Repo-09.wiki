@@ -1,0 +1,2 @@
+## Problem definition version1.2:-
+Design a semi automatic rope stepping bot,which is asthetically pleasing and cost effective.It should be portable,user friendly with unique design and compact size.It should be able to move on the rope to a distance upto one meter,carrying load upto 50 grams.Machine should complete the process within 60 seconds and work on both batteries and main power supply.The budget of the bot should not exceed Rs.4000.
